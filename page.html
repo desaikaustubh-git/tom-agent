@@ -23,5 +23,6 @@ window.draw=async d=>{
    const L=wrap(c.line,24),H=L.length*82+60; h+=`<g transform="translate(540,520) scale(${back((c.j-2)/7)})"><rect x="-480" y="${-H/2}" width="960" height="${H}" rx="46" fill="#fff"/>${block(L,-H/2+88,62,'#14121f',82,700,0)}</g>`;
  } else h+=`<g transform="translate(930,1700) scale(.45)">${rex('curious',0,d.f)}</g>`;
  h+=`<rect x="0" y="1908" width="1080" height="12" fill="#ffd23f" style="transform:scaleX(${d.done})"/>`;
- S.innerHTML=h; };
+ S.innerHTML=h;
+ for(const t of S.querySelectorAll('text')) if(t.getComputedTextLength()>960){t.setAttribute('textLength',960);t.setAttribute('lengthAdjust','spacingAndGlyphs');} };
 </script>

@@ -15,7 +15,7 @@ Return JSON only: {"title": str, "description": str, "hook_card": str (max 4 wor
 
 def ask(prompt):
     """One question to the Gemini website, signed out: no key and no account."""
-    for n in range(3):
+    for n in range(5):
         with sync_playwright() as pw:
             b = pw.chromium.launch(); p = b.new_page(locale="en-US")
             try:
@@ -44,7 +44,7 @@ def ask(prompt):
                 print(f"gemini: {type(e).__name__}: {str(e)[:200]} ({p.url})")
             finally:
                 b.close()
-        time.sleep(30 * (n + 1))
+        time.sleep(15 * (n + 1))
     raise RuntimeError("the Gemini website gave no usable reply")
 
 
