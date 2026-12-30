@@ -5,9 +5,6 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import brain, publish, radar, render
 
-if not os.environ.get("GEMINI_API_KEY"):
-    sys.exit(print("GEMINI_API_KEY is not set yet: nothing made") or 0)
-
 HERE = Path(__file__).resolve().parent
 state_file = HERE / "state.json"
 state = json.loads(state_file.read_text()) if state_file.exists() else {"done": [], "days": {}, "tip": 0}

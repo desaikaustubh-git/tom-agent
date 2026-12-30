@@ -6,13 +6,13 @@ Runs on GitHub Actions once an hour, with this PC switched off.
 - **Tip reel** ("you are doing X wrong") if a day has had no news reel by 18:00 US Eastern.
 - At most 3 reels a day.
 - Before anything is made: every quote must be on the source page, every figure must be in a quote, and a second Gemini pass checks the script.
+- Gemini is used through its website, signed out, with Playwright: no API key. If Google changes the page or blocks the runner, no reel is made and the run fails.
 - Nothing is posted until the repository variable `POSTING` is `on`. Until then each video is saved on the run page (Actions > run > `reel`) for 7 days.
 
 ## Sign-ins you add once (Settings > Secrets and variables > Actions)
 
 | Secret | Where it comes from |
 |---|---|
-| `GEMINI_API_KEY` | aistudio.google.com > Get API key (free tier) |
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET` | Google Cloud console: new project, enable "YouTube Data API v3", create an OAuth client of type Desktop app. Publish the consent screen, or the token expires after 7 days |
 | `YT_REFRESH_TOKEN` | Sign in once with that client as the channel owner, scope `youtube.upload` |
 | `IG_USER_ID`, `IG_TOKEN` | developers.facebook.com: app with Instagram content publishing, on the professional account linked to the Facebook Page; use a long-lived token |

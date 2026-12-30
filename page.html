@@ -17,7 +17,7 @@ window.draw=async d=>{
  q.forEach((l,i)=>{ if(lit>i) h+=`<rect x="60" y="${y0+i*60-42}" width="${Math.min(1,lit-i)*l.length*21}" height="54" fill="#ffd23f"/>`; });
  h+=block(q,y0,38,'#101418',60,400,70,'start');
  h+=`<g transform="translate(540,862) scale(${k})"><rect x="-460" y="-56" width="920" height="112" rx="20" fill="#101418"/>${block([d.card],18,48,'#ffd23f',0,700,0)}</g>`;
- h+=`<rect x="0" y="1420" width="1080" height="150" fill="rgba(0,0,0,.55)"/>`+block(wrap(d.caption,30).slice(0,2),1485,54,'#fff',66);
+ h+=`<rect x="0" y="935" width="1080" height="150" fill="rgba(0,0,0,.55)"/>`+block(wrap(d.caption,30).slice(0,2),1000,54,'#fff',66);
  if(d.rex){ const c=d.rex,p=back(c.j/8); h=`<rect width="1080" height="1920" fill="rgba(8,8,16,.9)"/>`;
    h+=`<g transform="translate(540,1180) scale(${1.45*p})">${rex(c.mood,c.mouth,d.f)}</g>`;
    const L=wrap(c.line,24),H=L.length*82+60; h+=`<g transform="translate(540,520) scale(${back((c.j-2)/7)})"><rect x="-480" y="${-H/2}" width="960" height="${H}" rx="46" fill="#fff"/>${block(L,-H/2+88,62,'#14121f',82,700,0)}</g>`;

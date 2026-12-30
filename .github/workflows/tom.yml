@@ -3,7 +3,7 @@ on:
   schedule: [{cron: "7 * * * *"}]
   workflow_dispatch:
     inputs:
-      selftest: {description: "Layout test without Gemini, never posted", type: boolean, default: false}
+      selftest: {description: "Make one test reel, never posted", type: boolean, default: false}
 concurrency: {group: tom, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
@@ -24,7 +24,6 @@ jobs:
           [ -f voices-v1.0.bin ] || curl -sSLfO $base/voices-v1.0.bin
       - run: python ${{ inputs.selftest && 'selftest.py' || 'run.py' }}
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
