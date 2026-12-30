@@ -1,0 +1,238 @@
+{
+ "sources": [
+  {
+   "name": "OpenAI",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://openai.com/news/rss.xml",
+   "weight": 5
+  },
+  {
+   "name": "Google AI",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://blog.google/technology/ai/rss/",
+   "weight": 4
+  },
+  {
+   "name": "Google",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://blog.google/rss/",
+   "weight": 3
+  },
+  {
+   "name": "Google DeepMind",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://deepmind.google/blog/rss.xml",
+   "weight": 4
+  },
+  {
+   "name": "Google Developers",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://developers.googleblog.com/feeds/posts/default",
+   "weight": 3
+  },
+  {
+   "name": "Android Developers",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://android-developers.googleblog.com/feeds/posts/default",
+   "weight": 3
+  },
+  {
+   "name": "Meta",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://about.fb.com/news/feed/",
+   "weight": 4
+  },
+  {
+   "name": "Microsoft",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://blogs.microsoft.com/feed/",
+   "weight": 4
+  },
+  {
+   "name": "Windows",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://blogs.windows.com/feed/",
+   "weight": 3
+  },
+  {
+   "name": "Apple",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://www.apple.com/newsroom/rss-feed.rss",
+   "weight": 5
+  },
+  {
+   "name": "Nvidia",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://nvidianews.nvidia.com/releases.xml",
+   "weight": 5
+  },
+  {
+   "name": "Nvidia blog",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://blogs.nvidia.com/feed/",
+   "weight": 2
+  },
+  {
+   "name": "AMD",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://ir.amd.com/news-events/press-releases/rss",
+   "weight": 4
+  },
+  {
+   "name": "Samsung",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://news.samsung.com/global/feed",
+   "weight": 2
+  },
+  {
+   "name": "Raspberry Pi",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://www.raspberrypi.com/news/feed/",
+   "weight": 2
+  },
+  {
+   "name": "Mistral",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://mistral.ai/rss.xml",
+   "weight": 3
+  },
+  {
+   "name": "Hugging Face",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://huggingface.co/blog/feed.xml",
+   "weight": 2
+  },
+  {
+   "name": "GitHub",
+   "tier": 1,
+   "kind": "feed",
+   "url": "https://github.blog/changelog/feed/",
+   "weight": 2
+  },
+  {
+   "name": "Ars Technica",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://feeds.arstechnica.com/arstechnica/index",
+   "weight": 2
+  },
+  {
+   "name": "The Verge",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://www.theverge.com/rss/index.xml",
+   "weight": 2
+  },
+  {
+   "name": "TechCrunch",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://techcrunch.com/feed/",
+   "weight": 2
+  },
+  {
+   "name": "Tom's Hardware",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://www.tomshardware.com/feeds/all",
+   "weight": 2
+  },
+  {
+   "name": "Hacker News 200+",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://hnrss.org/frontpage?points=200",
+   "weight": 2
+  },
+  {
+   "name": "BBC News",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   "weight": 3
+  },
+  {
+   "name": "The New York Times",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+   "weight": 3
+  },
+  {
+   "name": "CNBC",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "weight": 3
+  },
+  {
+   "name": "Wired",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://www.wired.com/feed/rss",
+   "weight": 3
+  },
+  {
+   "name": "Engadget",
+   "tier": 2,
+   "kind": "feed",
+   "url": "https://www.engadget.com/rss.xml",
+   "weight": 3
+  }
+ ],
+ "mainstream": [
+  "BBC News",
+  "The New York Times",
+  "CNBC",
+  "The Verge",
+  "TechCrunch",
+  "Wired",
+  "Ars Technica",
+  "Engadget"
+ ],
+ "same_story": 0.18,
+ "min_outlets": 3,
+ "max_age_hours": 18,
+ "max_per_day": 3,
+ "drop": "\\$\\d+ off|\\b(deals?|discounts?|best .{0,30}(20\\d\\d|deals|gifts?)|review|gift guide|coupons?|black friday|boxing day|how to|tips|podcast|opinion|editorial|in memoriam|infographic|webinar|case stud(y|ies)|hands-on|recap)\\b",
+ "off_limits": "\\b(elections?|midterms?|trump|congress|senate|ipo|initial public offering|shares?|stock|earnings|dividend|quarterly results|investors?|lawsuit|sues?|settle(s|ment)?|court|verdict|trial|indict\\w*|cancer|drug|therapy|clinical|patients?|disease|medical)\\b",
+ "tips": [
+  {
+   "topic": "writing better prompts",
+   "outlet": "Google AI for Developers",
+   "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+  },
+  {
+   "topic": "prompting Claude",
+   "outlet": "Anthropic docs",
+   "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/claude-4-best-practices"
+  },
+  {
+   "topic": "prompting ChatGPT",
+   "outlet": "OpenAI docs",
+   "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+  },
+  {
+   "topic": "spotting phishing made with AI",
+   "outlet": "CISA",
+   "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
+  }
+ ]
+}
