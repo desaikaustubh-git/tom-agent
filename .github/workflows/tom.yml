@@ -1,6 +1,6 @@
 name: tech-tom
 on:
-  schedule: [{cron: "7 * * * *"}]
+  schedule: [{cron: "7,22,37,52 * * * *"}]  # GitHub drops many scheduled starts; asking often keeps checks near hourly
   workflow_dispatch:
     inputs:
       selftest: {description: "Make one test reel, never posted", type: boolean, default: false}

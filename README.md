@@ -30,5 +30,5 @@ claims come from the brand's own facts, and Tom never says they used or liked th
 ## Limits of the free setup
 
 - Tom is a loop of pre-rendered clips (`make_tom_clips.py`, on the PC); they do not lip-sync new lines.
-- GitHub can start an hourly job late. A private repository has a monthly allowance of free minutes.
+- GitHub starts scheduled jobs late or drops them, so the job asks to run four times an hour. A private repository has a monthly allowance of free minutes.
 - A scheduled workflow in a repository with no activity for 60 days gets switched off; the state commit keeps it active while reels are being made.
