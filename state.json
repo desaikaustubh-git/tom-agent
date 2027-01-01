@@ -5,10 +5,12 @@
   "SpaceX reportedly used Anthropic's AI models to train Grok",
   "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
   "Google\u2019s Gemini AI code breach is being investigated by the FBI",
-  "Google says the Gemini hack was material. It hasn\u2019t said why"
+  "Google says the Gemini hack was material. It hasn\u2019t said why",
+  "writing better prompts"
  ],
  "days": {
-  "2026-12-30": 2
+  "2026-12-30": 2,
+  "2026-12-31": 1
  },
- "tip": 0
+ "tip": 1
 }
