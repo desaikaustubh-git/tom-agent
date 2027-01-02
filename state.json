@@ -6,11 +6,13 @@
   "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
   "Google\u2019s Gemini AI code breach is being investigated by the FBI",
   "Google says the Gemini hack was material. It hasn\u2019t said why",
-  "writing better prompts"
+  "writing better prompts",
+  "prompting Claude"
  ],
  "days": {
   "2026-12-30": 2,
-  "2026-12-31": 1
+  "2026-12-31": 1,
+  "2027-01-01": 1
  },
- "tip": 1
+ "tip": 2
 }
